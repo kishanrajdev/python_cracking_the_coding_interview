@@ -55,6 +55,9 @@ class LinkedList:
 
         return False
 
+    def to_list(self):
+        return [x for x in self]
+
     def __iter__(self):
         curr = self.head
         while curr is not None:
